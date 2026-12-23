@@ -332,3 +332,47 @@ main{position:relative;isolation:isolate;overflow-x:clip}
 .foot__social{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin:0 0 1.2rem}
 .foot__social a{color:#E6E0F7;text-decoration:none;letter-spacing:.04em;border-bottom:1px solid rgba(230,224,247,.35);padding-bottom:2px}
 .foot__social a:hover{border-color:#F0A6CB;color:#fff}
+
+/* mosaico de detalles (23 dic) */
+.mosaico{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:2rem 0}
+.mosaico figure{margin:0}
+.mosaico img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--t-r-media);box-shadow:0 18px 40px -28px rgba(52,64,127,.55)}
+.mosaico figcaption{font-size:.85rem;color:var(--t-tinta-2);margin-top:.5rem;text-align:center}
+@media(min-width:720px){.mosaico{grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}}
+/* página de inscripción */
+.hero--pago{padding-bottom:1rem}
+.pago{margin:1.4rem 0 0;background:var(--t-crema-2);border-radius:var(--t-r-card);padding:1.1rem 1.2rem}
+.pago ol{margin:0;padding-left:1.2rem}.pago li{margin:.3rem 0}
+
+/* sin cursivas (regla de marca, 18 dic) */
+*{font-style:normal!important}
+
+/* programa de 5 meses (23 dic) */
+.ruta{list-style:none;margin:2rem 0;padding:0;display:grid;gap:1rem}
+.ruta li{background:#fffdf9;border:1px solid rgba(166,138,236,.35);border-radius:var(--t-r-card);padding:1.2rem}
+.ruta h3{margin:.2rem 0;color:var(--t-morado)}
+.ruta p{margin:.3rem 0}
+.ruta__meta{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#2F6F66}
+.ruta__sub{font-weight:700;color:var(--t-tinta-2)}
+.h2--sep{margin-top:3rem}
+.sellos{list-style:none;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.sellos li{background:#fffdf9;border:1px solid rgba(166,138,236,.5);border-radius:999px;padding:.35rem .9rem;font-size:.9rem;font-weight:700;color:var(--t-morado)}
+.stack{list-style:none;padding:0;margin:1.6rem 0 0}
+.stack li{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;padding:1rem 0;border-bottom:1px solid rgba(166,138,236,.35)}
+.stack h3{font-size:1.1rem;margin:0 0 .2rem}.stack p{margin:0}
+.stack__v{font-family:var(--t-serif);font-size:1.15rem;white-space:nowrap;color:var(--t-morado)}
+.stack__total .stack__v{font-size:1.7rem}
+.planes{display:grid;gap:1rem;margin-top:2rem}
+.plan{background:#fffdf9;color:var(--t-tinta);border-radius:var(--t-r-card);padding:1.4rem;display:flex;flex-direction:column}
+.plan--main{box-shadow:0 0 0 3px var(--t-celeste)}
+.plan h3{color:var(--t-morado);margin:.2rem 0}
+.plan__tag{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#2F6F66;margin:0}
+.plan__antes{margin:.3rem 0;color:var(--t-tinta-2)}
+.plan__v{font-family:var(--t-serif);font-size:2.3rem;margin:.2rem 0;line-height:1.1}
+.plan__v span{font-family:var(--t-sans);font-size:.85rem}
+.plan__ahorro{font-weight:700;color:#0B4F49;background:#E3F7F3;border-radius:12px;padding:.4rem .7rem}
+.plan ul{padding-left:1.1rem;flex:1}
+.plan .btn{background:var(--t-morado);color:#fff;justify-content:center;margin-top:1rem}
+.plan__nota{margin-top:1.4rem}
+@media(min-width:720px){.ruta{grid-template-columns:repeat(2,minmax(0,1fr))}.ruta--x{}.planes{grid-template-columns:repeat(2,minmax(0,1fr));max-width:820px;margin-inline:auto}}
+*{font-style:normal!important}

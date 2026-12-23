@@ -45,11 +45,11 @@
     dl.push(Object.assign({ event: event }, params));
     if (consent !== 'granted') return;
     if (window.gtag && isSet(GA4_ID)) {
-      if (event === 'whatsapp_click') window.gtag('event', 'generate_lead', { method: 'whatsapp', ctx: params.ctx, currency: 'COP', value: 300000 });
+      if (event === 'whatsapp_click') window.gtag('event', 'generate_lead', { method: 'whatsapp', ctx: params.ctx });
       else window.gtag('event', event, params);
     }
     if (window.fbq && isSet(META_PIXEL_ID) && event === 'whatsapp_click') {
-      window.fbq('track', 'Lead', { content_name: 'Metamorfosis Consciente 30 ene 2027', ctx: params.ctx, currency: 'COP', value: 300000 });
+      window.fbq('track', 'Lead', { content_name: 'Transformadas cohorte 1', ctx: params.ctx });
     }
   }
 

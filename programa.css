@@ -1,0 +1,46 @@
+*{font-style:normal!important}
+.entra{transition:opacity .6s ease,transform .6s ease}
+.anima .entra:not(.ya){opacity:0;transform:translateY(22px)}
+main{overflow-x:clip}
+.hero2{padding:3rem 0;text-align:center;background:linear-gradient(180deg,#EEF6F6,transparent)}
+.hero2__texto{max-width:760px;margin:0 auto}
+.hero2 h1{font-size:clamp(2rem,7vw,3.4rem);line-height:1.15}
+.hero2 h1 em{color:var(--t-morado)}
+.hero2 .cta-block{display:flex;flex-direction:column;align-items:center}
+.sil{display:block;width:120px;height:120px;margin:0 auto;background:var(--c);-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center}
+.espejo4{display:grid;gap:.8rem;margin-top:1.6rem}
+.nota4{margin:0;background:#fff;border-radius:16px;padding:1.2rem}
+.trios{display:grid;gap:2rem;margin-top:2rem;text-align:center}
+.trio h3{color:var(--d);margin:1rem 0 .4rem}.trio p{margin:0 auto;max-width:34ch}
+.etapas{list-style:none;padding:0;margin:2rem auto 0;max-width:860px;display:grid;gap:1.2rem}
+.etapa{display:grid;gap:1.2rem;background:color-mix(in srgb,var(--c) 9%,#fff);border-radius:20px;padding:1.8rem 1.4rem;border-top:6px solid var(--c)}
+.etapa__meta{color:var(--d);font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0}
+.etapa h3{font-size:1.7rem;color:var(--d);margin:.3rem 0 .1rem}.etapa__sub{font-weight:700;margin:.1rem 0 .6rem}
+.etapa ul{margin:0;padding-left:1.1rem}.etapa li{margin:.3rem 0}.etapa li::marker{color:var(--c)}
+.foto-grupo figure{margin:0 auto;max-width:1040px}.foto-grupo img{width:100%;border-radius:20px}
+.foto-grupo figcaption{text-align:center;color:var(--t-morado);margin-top:.8rem}
+.regalos{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:1rem}
+.regalo{background:#fff;border-radius:16px;padding:1.4rem;text-align:center;border-top:4px solid var(--c);display:flex;flex-direction:column}
+.regalo h3{margin:0 0 .4rem;font-size:1.2rem}.regalo p{margin:0 0 .6rem}
+.regalo__v{margin-top:auto!important;font-family:var(--t-serif);font-size:1.4rem;color:var(--t-morado)}
+.inversion{background:#2A2454;color:#fff}.inversion h2{color:#fff}
+.oro{background:#211B45;border:1px solid #E8BE55;border-radius:20px;padding:2rem 1.2rem;margin:1.8rem 0 1.2rem}
+.oro__antes-t{margin:0;text-transform:uppercase;letter-spacing:.18em;font-weight:700;font-size:.8rem;color:#CFC6F2}
+.oro__antes{margin:.2rem 0 1.2rem;font-family:var(--t-serif);font-size:clamp(2.3rem,11vw,3.6rem);color:#B9B0DC}
+.oro__antes s{text-decoration:line-through;text-decoration-thickness:3px}
+.oro__t{font-weight:700;color:#F6DC93;margin:0;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem}
+.oro__v{font-family:var(--t-serif);font-size:clamp(3rem,15vw,5rem);margin:.2rem 0;line-height:1.05;color:#E8BE55}
+.oro__cop{margin:0 0 .8rem}.oro__ahorro{font-weight:700;color:#FFE9A8}
+.oro .btn{background:#E8BE55;color:#2A2454;justify-content:center;margin-top:.6rem}
+.cuotas{background:#fff;color:var(--t-tinta);border-radius:20px;padding:1.4rem}
+.cuotas h3{margin:0;color:var(--t-morado)}.cuotas__total{margin:.2rem 0;color:var(--t-tinta-2)}
+.cuotas ol{list-style:none;padding:0;margin:1rem 0}.cuotas li{display:flex;gap:.8rem;align-items:center;justify-content:space-between;padding:.6rem 0;border-bottom:1px solid #e5e0f5;text-align:right}.cuotas li b{font-family:var(--t-serif);font-size:1.4rem;color:var(--t-morado)}
+.cuotas .btn{background:var(--t-morado);color:#fff;justify-content:center}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}.chips span{border:1px solid #cfc6f2;border-radius:999px;padding:.3rem .8rem;font-size:.85rem;color:var(--t-morado)}
+.voces{display:grid;gap:1rem;margin-top:1.6rem}
+.voz{margin:0;background:#fff;border-radius:16px;padding:1.4rem;border-left:4px solid var(--c)}
+.voz blockquote{margin:0;font-family:var(--t-serif);font-size:1.15rem}.voz figcaption{font-size:.85rem;margin-top:.6rem}
+.cierre2{color:#fff;background:#4A3A8C}.cierre2 h2{color:#fff}
+@media(min-width:640px){.espejo4{grid-template-columns:repeat(4,minmax(0,1fr))}.trios,.regalos,.voces{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:760px){.etapa{grid-template-columns:200px 1fr;align-items:center}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.anima .entra:not(.ya){opacity:1;transform:none}}

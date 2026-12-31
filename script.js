@@ -55,6 +55,9 @@
 
   // ---- Aviso de cookies ----
   var banner = document.querySelector('.cookies');
+  // Sin IDs de medición no hay cookies que pedir: ni aviso ni botón de preferencias.
+  if (!isSet(GA4_ID) && !isSet(META_PIXEL_ID)) banner = null;
+  else document.querySelectorAll('[data-cookie-wrap]').forEach(function (w) { w.hidden = false; });
   function setConsent(v) {
     var prev = consent; consent = v;
     try { localStorage.setItem(CONSENT_KEY, v); } catch (e) {}

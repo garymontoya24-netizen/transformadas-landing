@@ -57,13 +57,13 @@ summary{cursor:pointer;padding:1rem 0;list-style:none}summary::-webkit-details-m
 .cierre a.btn{color:#141A3D}
 
 /* ---------- equilibrio: color en algunos lugares ---------- */
-:root{--turquesa:#16A99C;--celeste:#4C93C9;--lila:#5B7FD1;--rosa:#C4578A;--miel:#D69A12}
-.top{border-bottom:0;position:relative}.top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--lila),var(--celeste),var(--turquesa),#FFC42D,var(--rosa))}
+:root{--turquesa:#16A99C;--celeste:#4C93C9;--lila:#5B7FD1;--rosa:#14213D;--miel:#12877D}
+.top{border-bottom:0;position:relative}.top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#14213D,#1F5F8F,#7CCBF2,#16A99C,#14213D)}
 .hero{background:radial-gradient(520px 380px at 92% 8%,rgba(76,147,201,.20),transparent 70%),radial-gradient(460px 340px at 68% 100%,rgba(22,169,156,.14),transparent 70%),radial-gradient(420px 300px at 0% 100%,rgba(255,196,45,.14),transparent 70%)}
 /* lo que hace distinto: tres tarjetas de color */
 #distinto{background:linear-gradient(180deg,#EAF6FB,#fff 70%)}
 .tres article{border-top:0;border-radius:14px;padding:1.6rem 1.4rem;color:#fff;box-shadow:0 18px 30px -22px rgba(20,33,61,.7)}
-.tres article p{color:#fff}.tres article:nth-child(1){background:linear-gradient(150deg,#12877D,#1FB3A4)}.tres article:nth-child(2){background:linear-gradient(150deg,#2560A0,#4C93C9)}.tres article:nth-child(3){background:linear-gradient(150deg,#A8446F,#CF7398)}
+.tres article p{color:#fff}.tres article:nth-child(1){background:linear-gradient(150deg,#12877D,#1FB3A4)}.tres article:nth-child(2){background:linear-gradient(150deg,#2560A0,#4C93C9)}.tres article:nth-child(3){background:linear-gradient(150deg,#14213D,#2E4A7A)}
 /* testimonios sobre el valle */
 #testimonios{border:0;background:linear-gradient(180deg,#D9F0FB 0%,rgba(217,240,251,.55) 45%,rgba(217,240,251,0)),url(assets/tatika/valle.webp) center bottom/cover;padding-bottom:9rem}
 .voces blockquote{background:rgba(255,255,255,.94);border-left:0;border-top:4px solid var(--turquesa);border-radius:12px;padding:1.4rem;box-shadow:0 20px 30px -24px rgba(20,33,61,.8)}
@@ -73,9 +73,75 @@ summary{cursor:pointer;padding:1rem 0;list-style:none}summary::-webkit-details-m
 .etapas .etapa__num{width:2.4rem;height:2.4rem;border-radius:50%;background:var(--m);color:#fff;display:grid;place-items:center;font-size:1.15rem}
 .etapas summary::after{color:var(--m)}
 /* ¿es para ti? */
-.para>div{border-radius:14px;padding:1.2rem 1.5rem;background:#E3F5EF}.para>div+div{background:#FBEAF0}
+.para>div{border-radius:14px;padding:1.2rem 1.5rem;background:#E3F5EF}.para>div+div{background:#EEF4FB}
 /* cierre al amanecer */
 .cierre{background:linear-gradient(180deg,rgba(20,33,61,.94) 30%,rgba(20,33,61,.55)),url(assets/tatika/camino.webp) center 70%/cover;padding:6rem 0}
 
 .voces video{width:100%;aspect-ratio:9/16;border-radius:14px;background:#14213D;box-shadow:0 20px 30px -22px rgba(20,33,61,.8)}
 @media (max-width:860px){.voces video{max-width:320px;margin:0 auto}}
+
+/* botones de WhatsApp con brillo */
+a.btn,a.sticky__btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:.6rem;border-radius:999px;animation:latido 2.6s ease-in-out infinite}
+a.sticky__btn,a.btn--block{display:flex}
+.wa{width:1.35em;height:1.35em;flex:none}
+a.btn::after,a.sticky__btn::after{content:"";position:absolute;top:-20%;bottom:-20%;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.85),transparent);transform:skewX(-20deg);animation:brillo 3.2s ease-in-out infinite;pointer-events:none}
+a.btn:hover{transform:translateY(-2px)}
+@keyframes brillo{0%,55%{left:-60%}85%,100%{left:130%}}
+@keyframes latido{0%,100%{box-shadow:0 6px 16px -8px rgba(190,130,0,.8),0 0 0 0 rgba(255,196,45,.55)}50%{box-shadow:0 8px 24px -6px rgba(255,196,45,.95),0 0 0 9px rgba(255,196,45,0)}}
+@media (prefers-reduced-motion:reduce){a.btn,a.sticky__btn,a.btn::after,a.sticky__btn::after,.trazo path{animation:none!important}a.btn::after,a.sticky__btn::after{display:none}}
+/* mapa del tesoro */
+.mapa{position:relative;text-align:center;padding:2.8rem 2rem 2.2rem;border-radius:18px;color:#3F3322;
+ background:radial-gradient(ellipse at 20% 12%,rgba(255,255,255,.75),transparent 55%),radial-gradient(ellipse at 85% 90%,rgba(160,120,60,.3),transparent 60%),repeating-radial-gradient(circle at 30% 70%,rgba(120,90,45,.05) 0 1px,transparent 1px 5px),#F1E3C2;
+ box-shadow:inset 0 0 70px rgba(130,90,35,.35),0 26px 40px -28px rgba(60,40,10,.6);border:1px solid #CBB382}
+.mapa::before{content:"";position:absolute;inset:11px;border:2px solid rgba(110,80,40,.45);outline:1px solid rgba(110,80,40,.35);outline-offset:4px;border-radius:10px;pointer-events:none}
+.mapa .kicker{color:#8A6A34}.mapa h2{margin-bottom:.6em}
+.ruta{position:relative}.ruta ol{list-style:none;margin:0;padding:0;position:relative}
+.trazo{position:absolute;left:48px;width:calc(100% - 96px);top:0;height:100%;overflow:visible}
+.trazo path{fill:none;stroke:#6E4E28;stroke-width:3.5;stroke-dasharray:12 12;stroke-linecap:round;vector-effect:non-scaling-stroke;animation:camina 1.8s linear infinite}
+@keyframes camina{to{stroke-dashoffset:-48}}
+.parada{height:180px;display:flex;align-items:center;gap:1.4rem;text-align:left}.parada.c2,.parada.c4{flex-direction:row-reverse;text-align:right}
+.parada p{margin:0;flex:1;font-family:"Marcellus",serif;font-size:1.3rem;line-height:1.45}
+.medalla{flex:none;width:96px;height:96px;border-radius:50%;display:grid;place-items:center;background:var(--m);border:4px solid #F8EDD0;box-shadow:0 0 0 3px #7A5A30,0 12px 18px -8px rgba(50,30,5,.7)}
+.medalla svg{width:58px;height:58px;fill:none;stroke:#fff;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}.medalla .f{fill:#fff;stroke:none}
+.c1{--m:#1F5F8F}.c2{--m:#16A99C}.c3{--m:#14213D}.c4{--m:#B7862B}.parada.c4 p{font-size:1.5rem}
+@media (max-width:600px){.mapa{padding:2.2rem 1.3rem 1.6rem}.trazo{left:36px;width:calc(100% - 72px)}.parada{height:170px;gap:1rem}.medalla{width:72px;height:72px;border-width:3px}.medalla svg{width:44px;height:44px}.parada p,.parada.c4 p{font-size:1.08rem}}
+@media (prefers-reduced-motion:reduce){.trazo path{animation:none}}
+
+/* dibujos de línea */
+.ic{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.aro{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.55);color:#fff;margin-bottom:.9rem}.aro .ic{width:28px;height:28px}
+.etapas .etapa__num .ic{width:1.5rem;height:1.5rem}
+/* testimonios más pequeños y sutiles */
+.voces{display:flex;flex-wrap:wrap;justify-content:center;gap:1.4rem}
+.voces video{width:210px;max-width:100%;margin:0;border-radius:10px;box-shadow:0 8px 18px -14px rgba(20,33,61,.55);border:1px solid rgba(20,33,61,.12)}
+#testimonios{padding-bottom:6rem}
+@media (max-width:860px){.voces{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;gap:.9rem;padding-bottom:.6rem}.voces video{flex:none;width:165px;scroll-snap-align:start}}
+/* mapa con los colores de Transformadas, angosto y compacto */
+.mapa{max-width:470px;margin:0 auto;padding:2.2rem 1.4rem 1.2rem;border:0;border-radius:24px;color:#14213D;
+ background:radial-gradient(circle at 92% 6%,rgba(124,203,242,.45),transparent 45%),radial-gradient(circle at 4% 96%,rgba(22,169,156,.22),transparent 45%),linear-gradient(180deg,#F2FAFE,#FFFFFF 55%,#EEF7FD);
+ box-shadow:0 24px 44px -30px rgba(20,33,61,.55),0 0 0 1px rgba(31,95,143,.14)}
+.mapa::before{content:none}.mapa .kicker{color:#12877D}.mapa h2{font-size:1.45rem;margin-bottom:.3em}
+.trazo{left:35px;width:calc(100% - 70px)}.trazo path{stroke:#4C93C9;stroke-width:2.5;stroke-dasharray:4 9}
+@keyframes camina{to{stroke-dashoffset:-39}}
+.parada{height:112px;gap:.9rem}.parada p,.parada.c4 p{font-size:1.05rem;line-height:1.4}
+.medalla{width:70px;height:70px;border:3px solid #fff;box-shadow:0 0 0 1.5px var(--m),0 10px 16px -10px rgba(20,33,61,.7)}.medalla svg{width:40px;height:40px;stroke-width:2.6}
+.c1{--m:#1F5F8F}.c2{--m:#16A99C}.c3{--m:#4C93C9}.c4{--m:#14213D}
+@media (max-width:600px){.mapa{padding:1.9rem .9rem 1rem}.trazo{left:29px;width:calc(100% - 58px)}.parada{height:108px;gap:.7rem}.medalla{width:58px;height:58px}.medalla svg{width:34px;height:34px}.parada p,.parada.c4 p{font-size:.97rem}}
+/* dibujos hechos con Gemini y mas color de Transformadas (azul predominante; lila suave) */
+.medalla{background:#fff!important}.medalla img{width:82%;height:82%;object-fit:contain}
+.c1{--m:#1F5F8F}.c2{--m:#16A99C}.c3{--m:#7CCBF2}.c4{--m:#A68AEC}
+.aro{width:96px!important;height:96px!important;background:#fff!important;border:0!important;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 18px -12px rgba(20,33,61,.55)}
+.aro img{width:80%;height:80%;object-fit:contain}
+.tres article{text-align:center;color:#14213D!important;box-shadow:0 18px 30px -24px rgba(31,95,143,.55)!important}
+.tres article .aro{margin:0 auto .6rem}.tres article h3,.tres article p{color:#14213D!important}
+.tres article:nth-child(1){background:linear-gradient(170deg,#CDF0EC,#EFFBF9)!important;border-top:5px solid #16A99C}
+.tres article:nth-child(2){background:linear-gradient(170deg,#D3EDFC,#F1F9FE)!important;border-top:5px solid #7CCBF2}
+.tres article:nth-child(3){background:linear-gradient(170deg,#E7DFFB,#F7F5FE)!important;border-top:5px solid #A68AEC}
+header{border-bottom:0}header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,#4A3A8C,#1F5F8F,#7CCBF2,#16A99C,#A68AEC)}
+.kicker{color:#16A99C!important}
+.mapa{background:radial-gradient(circle at 92% 6%,rgba(124,203,242,.5),transparent 45%),radial-gradient(circle at 4% 96%,rgba(22,169,156,.28),transparent 45%),radial-gradient(circle at 100% 82%,rgba(166,138,236,.24),transparent 42%),linear-gradient(180deg,#F2FAFE,#fff 55%,#F3F9FE)!important}
+#espejo,#preguntas{background:linear-gradient(180deg,#EAF6FD,#F4FBFA)}
+#tata,#camino{background:linear-gradient(180deg,#F3F0FD,#EEF8FE)}
+#para-ti{background:linear-gradient(180deg,#EDF9F7,#fff)}
+.medalla{width:80px!important;height:80px!important}.medalla img{width:90%;height:90%}.trazo{left:40px!important;width:calc(100% - 80px)!important}
+@media (max-width:600px){.medalla{width:68px!important;height:68px!important}.trazo{left:34px!important;width:calc(100% - 68px)!important}.aro{width:84px!important;height:84px!important}}

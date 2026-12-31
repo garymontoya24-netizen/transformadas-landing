@@ -178,7 +178,7 @@ svg.wa path{fill:currentColor!important}
 #versiculo{background:linear-gradient(180deg,#DDF3F5 0%,#D8F2EC 50%,#E4F4F3 100%)!important}
 #distinto{background:linear-gradient(180deg,#E4F4F3 0%,#FDFEFF 35%,#F1ECFD 100%)!important}
 #tata{background:linear-gradient(180deg,#F1ECFD 0%,#E8E2FB 45%,#DCF0FC 100%)!important}
-#testimonios{background:linear-gradient(180deg,#DCF0FC 0%,rgba(217,240,251,.55) 45%,rgba(217,240,251,0) 70%,rgba(232,246,242,.0) 78%,#E6F5F1 100%),url(assets/tatika/valle.webp) center bottom/cover!important}
+#testimonios{background:linear-gradient(180deg,#DCF0FC 0%,rgba(217,240,251,.55) 45%,rgba(217,240,251,0) 70%,rgba(232,246,242,0) 62%,rgba(230,245,241,.7) 84%,#E6F5F1 100%),url(assets/tatika/valle.webp) center bottom/cover!important}
 #camino{background:linear-gradient(180deg,#E6F5F1 0%,#F7FCFB 30%,#EEE8FD 100%)!important}
 #para-ti{background:linear-gradient(180deg,#EEE8FD 0%,#F4F6FE 40%,#DFF2FC 100%)!important}
 #preguntas{background:linear-gradient(180deg,#DFF2FC 0%,#F8FCFD 45%,#E9F6F4 100%)!important}
@@ -191,3 +191,13 @@ h1.portada{font-family:"Marcellus",serif;font-weight:400;color:#4A3A8C;font-size
 .hero .sub{font-weight:700;color:#3F3F66;font-size:1.2rem}
 .hero__foto{width:min(100%,380px);justify-self:center!important;margin:0 auto}
 .hero__foto img{border-radius:999px 999px 10px 10px!important;border:8px solid #fff;outline:1.5px solid #B9A5EC;box-shadow:0 26px 40px -30px rgba(74,58,140,.6)!important;aspect-ratio:7/10;object-position:50% 50%;box-sizing:border-box}
+/* flechas hacia abajo entre paradas */
+.medalla{position:relative;overflow:visible}
+.c2 .medalla::before,.c3 .medalla::before,.c4 .medalla::before{content:"";position:absolute;left:50%;top:-20px;transform:translateX(-50%);border-left:10px solid transparent;border-right:10px solid transparent;border-top:15px solid #2B8FCB}
+.trazo path{stroke-dasharray:none!important;animation:none!important;stroke-width:3!important}
+#cierre{background:linear-gradient(180deg,rgba(14,24,48,0) 60%,#0E1830 100%),linear-gradient(180deg,#E9F6F4 0,rgba(233,246,244,.6) 80px,rgba(233,246,244,0) 220px,transparent),linear-gradient(180deg,rgba(20,33,61,0) 0,rgba(20,33,61,.94) 190px,rgba(20,33,61,.94) 45%,rgba(20,33,61,.55)),url(assets/tatika/camino.webp) center 70%/cover!important}
+.foot{border:0!important}
+/* celular: titulo, foto y despues el boton con sus datos */
+@media (max-width:860px){.hero__grid{display:flex;flex-direction:column;align-items:flex-start;gap:0}.hero__grid>div{display:contents}.hero__grid h1{order:1}.hero__grid .sub{order:2;margin-bottom:1.6rem}.hero__foto{order:3;align-self:center;margin:0 auto 1.8rem!important}.hero__grid .btn{order:4}.hero__grid .datos{order:5}.hero__grid .legal{order:6}}
+.medalla img[src*="mirada"]{width:72%!important;height:72%!important}
+@media (max-width:860px){.hero__grid .btn{align-self:center}.hero__grid .datos,.hero__grid .legal{align-self:center;text-align:center;margin-left:auto;margin-right:auto}}

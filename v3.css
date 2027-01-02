@@ -201,3 +201,14 @@ h1.portada{font-family:"Marcellus",serif;font-weight:400;color:#4A3A8C;font-size
 @media (max-width:860px){.hero__grid{display:flex;flex-direction:column;align-items:flex-start;gap:0}.hero__grid>div{display:contents}.hero__grid h1{order:1}.hero__grid .sub{order:2;margin-bottom:1.6rem}.hero__foto{order:3;align-self:center;margin:0 auto 1.8rem!important}.hero__grid .btn{order:4}.hero__grid .datos{order:5}.hero__grid .legal{order:6}}
 .medalla img[src*="mirada"]{width:72%!important;height:72%!important}
 @media (max-width:860px){.hero__grid .btn{align-self:center}.hero__grid .datos,.hero__grid .legal{align-self:center;text-align:center;margin-left:auto;margin-right:auto}}
+
+/* 2 ene: audios de Tata */
+.cita-v{margin:1.6rem auto 0;max-width:32em;text-align:center;font-family:"Marcellus",serif;font-size:1.1rem}
+.cita-v cite{display:block;margin-top:.5rem;font-family:inherit;font-size:.78rem;font-style:normal;opacity:.7}
+.mas{list-style:none;padding:0;margin:1.6rem auto 0;max-width:30em;text-align:center}
+.mas li{margin:.6rem 0}
+.puente{text-align:center;margin:2rem auto 0;max-width:30em}
+.etapa__txt{margin:.4rem 0 1.2rem;color:var(--gris)}
+.requisitos{margin-top:2rem;text-align:center;color:var(--gris);font-size:.92rem}
+#camino .btn{margin-top:1.6rem}
+#camino .btn .wa,#camino .btn svg{width:1.1em;height:1.1em;vertical-align:-.15em;margin-right:.4em}

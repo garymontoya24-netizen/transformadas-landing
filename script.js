@@ -123,7 +123,7 @@
       sticky.setAttribute('aria-hidden', on ? 'false' : 'true');
       sticky.querySelectorAll('a').forEach(function (a) { a.tabIndex = on ? 0 : -1; });
     };
-    new IntersectionObserver(function (e) { heroOut = !e[0].isIntersecting; upd(); }, { threshold: 0 }).observe(hero);
+    new IntersectionObserver(function (e) { heroOut = e[0].isIntersecting || e[0].boundingClientRect.top < 0; upd(); }, { threshold: 0 }).observe(document.getElementById('camino'));
     new IntersectionObserver(function (e) { cierreIn = e[0].isIntersecting; upd(); }, { threshold: 0.15 }).observe(cierre);
   }
 
